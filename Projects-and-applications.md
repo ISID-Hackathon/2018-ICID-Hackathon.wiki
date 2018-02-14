@@ -9,3 +9,9 @@ https://www.promedmail.org/
 The International Society for Infectious Diseases, along with Imperial College London, HealthMap, and Healthsites.io, will develop and deploy a user-friendly tool to estimate and visualize risks posed by outbreak events reported on ProMED to the rest of the world by combining multiple data streams into a single probabilistic framework.
 
 https://github.com/healthsites/mRIIDS/wiki
+
+# Healthmap
+
+HealthMap, a team of researchers, epidemiologists and software developers at Boston Children's Hospital founded in 2006, is an established global leader in utilizing online informal sources for disease outbreak monitoring and real-time surveillance of emerging public health threats. 
+
+http://www.healthmap.org/
