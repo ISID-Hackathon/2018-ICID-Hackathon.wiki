@@ -4,7 +4,7 @@
 | Content Cell  | https://healthsites.io/ |https://github.com/healthsites/healthsites/wiki/API |
 
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| First Header  | Second Header |Second Header  |
+| ------------- | ------------- | ------------- |
+| Content Cell  | Content Cell  |Second Header  |
+| Content Cell  | Content Cell  |Second Header  |
