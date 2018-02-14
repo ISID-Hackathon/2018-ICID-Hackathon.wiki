@@ -15,3 +15,10 @@ https://github.com/healthsites/mRIIDS/wiki
 HealthMap, a team of researchers, epidemiologists and software developers at Boston Children's Hospital founded in 2006, is an established global leader in utilizing online informal sources for disease outbreak monitoring and real-time surveillance of emerging public health threats. 
 
 http://www.healthmap.org/
+
+
+# Global Healthsites Mapping Project
+
+Building a global commons of health facility information with OpenStreetMap
+
+https://healthsites.io/
