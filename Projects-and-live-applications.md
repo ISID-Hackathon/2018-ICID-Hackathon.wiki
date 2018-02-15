@@ -22,3 +22,9 @@ http://www.healthmap.org/
 Building a global commons of health facility information with OpenStreetMap
 
 https://healthsites.io/
+
+# Project ECHO
+
+Project ECHO is an affiliated Africa CDC network of public health professionals working to strengthen national, regional and continental public health systems. The ECHO operating context promotes use of case-based learning and collaborative problem solving combined with the sharing of best-practices complemented by use of online workspaces as a means to share real-time information towards application to ongoing public health activities and programmes. 
+
+https://echo.unm.edu/
