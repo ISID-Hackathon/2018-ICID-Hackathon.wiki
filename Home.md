@@ -12,11 +12,12 @@ Essentially, there are six steps to a Hackathon:
 
 ![](https://static.wixstatic.com/media/13126a_1ae050a010b04c48b2b21991d8c88a61~mv2_d_6407_5220_s_4_2.jpg/v1/fill/w_754,h_603,al_c,q_85,usm_0.66_1.00_0.01/13126a_1ae050a010b04c48b2b21991d8c88a61~mv2_d_6407_5220_s_4_2.jpg)
 
-If you have never been to a Hackathon, don't worry! The organizers and mentors are here to guide participants through every step of the process (with the help of coffee, colored markers, and pizza).
+If you have never been to a Hackathon, don't worry! The organizers and mentors are here to guide participants through every step of the process (with a little help from coffee, colored markers, and pizza).
 
 The solutions you create have the potential to revolutionize health on a global scale. Plus, your team has the chance to win one of four prizes - the $1,500 USD Elsevier Foundation Award, 2 $250 USD ProMED Awards, and a personal use license to Aeroterra's ArcGIS platform.  
 
-We hope that you are looking forward to the event and cannot wait to see you in Buenos Aires later this month! 
+We hope you are looking forward to the event and cannot wait to meet you in Buenos Aires later this month! 
 
+See you soon! 
 The 2018 ICID Hackathon Organizers
 
