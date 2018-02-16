@@ -19,5 +19,6 @@ The solutions you create have the potential to revolutionize health on a global 
 We hope you are looking forward to the event and cannot wait to meet you in Buenos Aires later this month! 
 
 See you soon! 
+
 The 2018 ICID Hackathon Organizers
 
