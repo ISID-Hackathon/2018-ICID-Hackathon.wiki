@@ -17,3 +17,12 @@ Here is a short video explaining how 3D printing works. Some Hackers may already
 * Arduino Tutorial: https://www.youtube.com/watch?v=nL34zDTPkcs
 
 Hackers have access to the Arduino micro-controller platform. Never heard of it? Check out the link above to learn about this platform and its cool features. This little device integrates sensors, turns on LED lights, and much much more. Again, don't worry if you have never seen or used Arduino. Our onsite experts can help you determine if Arduino is right for your project and walk you through every step of the creation process! 
+
+
+* Aeroterra ArcGIS
+Aeroterra is providing complimentary access to their ArcGIS platform for all of our Hackers while at the 2018 ICID Hackathon. If your team decides to use their platform in your final project, you will be in the running for a personal use license which grants access to the platform after the event. To learn more about Aeroterra and their platform, check out the links below:
+
+- Aeroterra's Website for Health Services: http://www.aeroterra.com/industrias/salud/
+- Esri’s Health and Human Services Website: https://www.esri.com/en-us/industries/health/overview
+- “GIS for Care, Cure & Community “ (an Esri Video): https://www.youtube.com/watch?v=G78dyIdxPTk&feature=youtu.be
+ 
