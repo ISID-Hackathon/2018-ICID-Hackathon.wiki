@@ -28,3 +28,20 @@ https://healthsites.io/
 Project ECHO is an affiliated Africa CDC network of public health professionals working to strengthen national, regional and continental public health systems. The ECHO operating context promotes use of case-based learning and collaborative problem solving combined with the sharing of best-practices complemented by use of online workspaces as a means to share real-time information towards application to ongoing public health activities and programmes. 
 
 https://echo.unm.edu/
+
+# Humanitarian Exchange Language (HXL)
+
+https://github.com/HXLStandard/hxl-proxy/wiki/Source-page
+
+http://hxlstandard.org/wp-content/uploads/hxl-1_1beta-postcard-en.pdf
+
+
+## Cash and finance
+* #value  - money value (e.g. price, budget)
+* #currency - financial currency in use
+* #modality - main aid category (e.g. cash)
+* #channel - delivery means (e.g. smartcard)
+
+## Challenge
+
+What five tags would describe health?
