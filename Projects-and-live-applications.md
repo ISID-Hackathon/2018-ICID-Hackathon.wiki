@@ -45,3 +45,7 @@ http://hxlstandard.org/wp-content/uploads/hxl-1_1beta-postcard-en.pdf
 ## Challenge
 
 What five tags would describe health?
+
+# QGIS - A Free and Open Source Geographic Information System
+* https://www.qgis.org/en/site/
+* https://plugins.qgis.org/plugins/OSMtools/
