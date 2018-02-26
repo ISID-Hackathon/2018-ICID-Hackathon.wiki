@@ -1,4 +1,10 @@
-Here are some helpful links to help you at the Hackathon. Links will be updated regularly throughout the event, so check back periodically! 
+Here are some links to help you at the Hackathon. Links will be updated regularly throughout the event, so check back periodically! 
 
-* Event schedule: https://docs.google.com/spreadsheets/d/13BDSF4zjAWrPBUVHt-w9pcKfnWD6neDPzBY10goXgwI/edit?usp=sharing
+* **Event Schedule**: https://drive.google.com/open?id=1AvZL0vIXiQgmVN6ioM4Hpz-ZkZSMgi_S
+
+* **Technology Demo Schedule**: https://drive.google.com/open?id=1Gu95pzstXrJn6x2rnuZVxebbcdEaq2Ta
+
+* **Problem Pitch Summaries**: https://docs.google.com/spreadsheets/d/13BDSF4zjAWrPBUVHt-w9pcKfnWD6neDPzBY10goXgwI/edit?usp=sharing
+
+
 
