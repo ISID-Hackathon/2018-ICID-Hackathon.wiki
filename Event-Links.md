@@ -8,6 +8,6 @@ Here are some links to help you at the Hackathon. Links will be updated regularl
 
 * **Problem Pitch Summaries**: https://docs.google.com/spreadsheets/d/13BDSF4zjAWrPBUVHt-w9pcKfnWD6neDPzBY10goXgwI/edit?usp=sharing
 
-* **Presentation Template**: 
+* **Final Presentation Template**: https://docs.google.com/presentation/d/13V0DFr1bfNDYgl42UOxmjmjz89T2lxoOQ2RU_tH2Zhw/edit?usp=sharing
 
 
