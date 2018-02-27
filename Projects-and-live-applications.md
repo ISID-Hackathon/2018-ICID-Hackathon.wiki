@@ -53,4 +53,5 @@ What five tags would describe health?
 
  # IFRC - Epidemic and Pandemic Preparedness Program
 * [EP3 Overview document Option 2.pdf](https://github.com/ISID-Hackathon/2018-ICID-Hackathon/files/1760952/EP3.Overview.document.Option.2.pdf)
+* http://www.ifrc.org/en/what-we-do/health/diseases/pandemic-influenza/humanitarian-pandemic-preparedness-programme/
 * https://media.ifrc.org/ifrc/2018/01/30/world-economic-forum-pandemic-preparedness-divided-world/
