@@ -3,10 +3,10 @@
 This page will be updated throughout the event with links to relevant documents and other helpful materials. Stay tuned! 
 
 
-## Event Schedule: 
+## Event Schedule 
 [ICID Hackathon Schedule](https://drive.google.com/open?id=1AvZL0vIXiQgmVN6ioM4Hpz-ZkZSMgi_S)
 
-
+## Creative Commons
 [Creative Commons](https://creativecommons.org/)
 
 ## 3D Printing 
@@ -21,7 +21,7 @@ Here is a short video explaining how 3D printing works. Some Hackers may already
 
 This is a quickstart guide to setup your laptop (Mac) for data science. The guide has been prepared for work in global ecology, computing, and health projects.
 
-* Arduino 
+## Arduino 
 
 [Arduino Tutorial Link](https://www.youtube.com/watch?v=nL34zDTPkcs)
 
