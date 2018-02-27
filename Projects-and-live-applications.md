@@ -51,6 +51,6 @@ What five tags would describe health?
 * https://plugins.qgis.org/plugins/OSMtools/
 
 
- # Epidemic and Pandemic Preparedness Program
+ # IFRC - Epidemic and Pandemic Preparedness Program
 * [EP3 Overview document Option 2.pdf](https://github.com/ISID-Hackathon/2018-ICID-Hackathon/files/1760952/EP3.Overview.document.Option.2.pdf)
 * https://media.ifrc.org/ifrc/2018/01/30/world-economic-forum-pandemic-preparedness-divided-world/
