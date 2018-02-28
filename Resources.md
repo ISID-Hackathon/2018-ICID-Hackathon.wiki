@@ -29,6 +29,7 @@ Hackers have access to the Arduino micro-controller platform. Never heard of it?
 
 # Aeroterra GIS
 [Aeroterra ArcGIS Link](https://www.aeroterra.com)
+[Free Trial](https://www.esri.com/arcgis/trial)
 
 Aeroterra is providing complimentary access to their ArcGIS platform for all of our Hackers while at the 2018 ICID Hackathon. If your team decides to use their platform in your final project, you will be in the running for a personal use license which grants access to the platform after the event. To learn more about Aeroterra and their platform, check out the links below:
 
