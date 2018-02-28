@@ -39,7 +39,6 @@
 | World Bank Data | Free and open access to global development data | [https://data.worldbank.org/](https://data.worldbank.org/) |
 | World Bank Data Catalog | Development data | [http://datacatalog.worldbank.org/](http://datacatalog.worldbank.org/) |
 | WWF | Conservation Science Data and Tools | [http://worldwildlife.org/pages/conservation-science-data-and-tools](http://worldwildlife.org/pages/conservation-science-data-and-tools) |
-
 | The Water Point Data Exchange | The Water Point Data Exchange (WPDx) is the global platform for sharing water point data. | [https://www.waterpointdata.org/](https://www.waterpointdata.org/) |
 
 
