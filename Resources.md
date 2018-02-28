@@ -28,7 +28,9 @@ This is a quickstart guide to setup your laptop (Mac) for data science. The guid
 Hackers have access to the Arduino micro-controller platform. Never heard of it? Check out the link above to learn about this platform and its cool features. This little device integrates sensors, turns on LED lights, and much much more. Again, don't worry if you have never seen or used Arduino. Our onsite experts can help you determine if Arduino is right for your project and walk you through every step of the creation process! 
 
 # Aeroterra GIS
+
 [Aeroterra ArcGIS Link](https://www.aeroterra.com)
+
 [Free Trial](https://www.esri.com/arcgis/trial)
 
 Aeroterra is providing complimentary access to their ArcGIS platform for all of our Hackers while at the 2018 ICID Hackathon. If your team decides to use their platform in your final project, you will be in the running for a personal use license which grants access to the platform after the event. To learn more about Aeroterra and their platform, check out the links below:
