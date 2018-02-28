@@ -6,6 +6,8 @@ http://www.icid2018hackathon.isid.org/
 
 This GitHub page is designed to help attendees understand the resources offered at the 2018 ICID Hackathon. Please use the navigation bar located on the right to learn more about the available data sets and see how they can be used to create projects. 
 
+[Hacking chat space](https://gitter.im/2018-ICID-Hackathon/Lobby)
+
 At the 2018 ICID Hackathon, participants are asked to solve infectious disease challenges rooted in water, sanitation, and hygiene (WASH) conditions. At the start of the event, everyone will have the chance to address the audience for one-minute to describe a WASH-related problem they wish to tackle while at the Hackathon. **Participants are asked to describe problems, not solutions when making their pitch**. By describing a problem, everyone can contribute to the development of a solution that addresses commonly overlooked barriers to implementation. 
 
 Essentially, there are six steps to a Hackathon: 
