@@ -4,7 +4,6 @@
 ---
 | Name   | Link | Twitter  | Chat |
 | -------------  | ------------- |------------- |------------- |
-| ICID Hackathon | [ICID Github](https://github.com/ISID-Hackathon/2018-ICID-Hackathon) | |
 | The Humanitarian Data Exchange | [humdata.org](https://data.humdata.org/) |  |   |
 | Global Healthsites Mapping Project  | [healthsites.io](https://healthsites.io/) and [API](https://github.com/healthsites/healthsites/wiki/API)  |[@sharehealthdata](https://twitter.com/sharehealthdata) |[Chat space](https://gitter.im/healthsites/healthsites) |
 | ProMED-mail | [promedmail.org](http://www.promedmail.org) | [@ProMED_mail](https://twitter.com/promed_mail) | Data Cut: https://goo.gl/zYYpa7 |
