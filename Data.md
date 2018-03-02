@@ -5,7 +5,7 @@
 | Name   | Link | Twitter  | Chat |
 | -------------  | ------------- |------------- |------------- |
 | The Humanitarian Data Exchange | [humdata.org](https://data.humdata.org/) |[@humdata](https://twitter.com/humdata)  |   |
-| Global Healthsites Mapping Project  | [healthsites.io](https://healthsites.io/) and [API](https://github.com/healthsites/healthsites/wiki/API)  |[@sharehealthdata](https://twitter.com/sharehealthdata) |[Chat space](https://gitter.im/healthsites/healthsites) |
+| Global Healthsites Mapping Project  | [healthsites.io](https://healthsites.io/) and [API](https://github.com/healthsites/healthsites/wiki/API)  |[@sharehealthdata](https://twitter.com/sharehealthdata) |[Gitter](https://gitter.im/healthsites/healthsites) |
 | ProMED-mail | [promedmail.org](http://www.promedmail.org) | [@ProMED_mail](https://twitter.com/promed_mail) | Data Cut: https://goo.gl/zYYpa7 |
 | GECHO data and guides | [gecho.org](https://www.gecho.org) | [@gecholabs](https://twitter.com/gecholabs) | |
 | Earth Observation data from archives all over the world | [geoportal.org](http://www.geoportal.org/) | [@geosec2025](https://twitter.com/geosec2025)  | |
